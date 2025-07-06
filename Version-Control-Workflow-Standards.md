@@ -71,7 +71,7 @@ You don’t need to use the exact same categories as PRs, nor is uppercase/lower
 
 ---
 
-## 🔄 Typical Workflow
+## Typical Workflow
 
 ```bash
 # 1. Create a new branch from main
@@ -92,7 +92,7 @@ git push -u origin DSD-14/user-signup
 
 ---
 
-## 🚫 What to Avoid
+## What to Avoid
 
 - ❌ Branches without ticket numbers (e.g. `signup-fix`)
 - ❌ Giant commits with unrelated changes
