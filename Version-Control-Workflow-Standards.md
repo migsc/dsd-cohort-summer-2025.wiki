@@ -67,6 +67,8 @@ You don’t need to use the exact same categories as PRs, nor is uppercase/lower
 - Every commit should contain the **ticket number** so it shows up in Jira.
 - Put it at the end of the subject line or in the body.
 
+### 5. Open a PR from the **Pull requests** tab on the on the Github repo's web page.
+
 ---
 
 ## 🔄 Typical Workflow
@@ -87,8 +89,6 @@ git commit -m "FEAT: Add signup UI with validation (CHRT-14)"
 # 4. Push your changes
 git push -u origin DSD-14/user-signup
 ```
-
-# 5. Open a PR from the **Pull requests** tab on the on the Github repo's web page.
 
 ---
 
