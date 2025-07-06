@@ -1,6 +1,6 @@
 Our team uses **code reviews** not just to catch bugs, but to ensure high-quality, consistent, and maintainable code. This is an important skill for working in a professional environment, and we should take it seriously.
 
-## Guidelines
+## Guidelines for Feedback
 
 Each Pull Request (PR) **must be reviewed by at least two team members** before it can be merged. **Both reviewers** must explicitly approve the PR.
 
