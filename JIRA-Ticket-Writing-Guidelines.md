@@ -4,7 +4,7 @@ Use this guide when creating new Jira tickets, especially during planning sessio
 
 ---
 
-## 🎯 What Every Ticket Should Contain
+## What Every Ticket Should Contain
 
 | Field              | Description                                                                 |
 |-------------------|-----------------------------------------------------------------------------|
@@ -73,7 +73,7 @@ Define what "done" looks like. Use checkboxes.
 
 ---
 
-## 🐞 Bug Tickets
+## Bug Tickets
 
 Use this format:
 
