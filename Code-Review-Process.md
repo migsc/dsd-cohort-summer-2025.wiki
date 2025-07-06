@@ -22,7 +22,7 @@ You should treat each code review like it’s a production release at your job. 
 - Aim to get your PRs **reviewed within 24–48 hours** and communicate in Discord if you need someone to review.
 - Keep PRs **as small and focused as possible**, and write **clear commit messages**.
 
-## Pull Request Titles
+## Titling Your PRs
 
 All PR titles must follow the format:
 
@@ -54,36 +54,5 @@ You’re free to choose whichever labels make sense to you, but be consistent. H
 | `TEST`             | Adds or updates test coverage                |
 | `STYLE`            | Code formatting, spacing, linting only       |
 
-> ✅ The ticket number from Jira (e.g., `DSD-14`) is **required** in parentheses at the end of the title.
+> The ticket number from Jira (e.g., `DSD-14`) is **required** in parentheses at the end of the title.
 
----
-
-## 🌿 Branch Naming Convention
-
-All branches must include the **Jira ticket number** so that Jira can automatically link the branch to the correct issue.
-
-**Format:**
-
-```
-TICKET-XX/brief-description
-```
-
-**Examples:**
-
-- `DSD-14/user-signup`
-- `DSD-08/fix-header-bug`
-- `DSD-02/update-readme`
-
-This is a **common practice in many companies**, and it helps:
-- Track PRs and commits in Jira
-- Automatically show progress in the Jira board
-- Keep history searchable and organized
-
----
-
-## 💡 Tips
-
-- Use **hyphens instead of spaces** in branch names.
-- If a branch includes multiple Jira tickets (rare), include the primary one first:  
-  `DSD-14-DSD-15/auth-and-signup`
-- Avoid long or vague titles like `updates` or `final`
