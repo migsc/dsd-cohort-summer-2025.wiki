@@ -1,1 +1,22 @@
-Welcome to the dsd-cohort-summer-2025 wiki!
+## Contacts
+
+Your cohort leads are:
+
+- Miguel Chateloin (mchateloin@gmail.com, @migsch on Discord)
+
+## Check-Ins and Meeting
+
+For this project, leads will check in with the team over Discord every Monday and Friday to get a sense of how much time team members have available and what they can accomplish. This will function as a simplified form of [sprint planning](https://www.atlassian.com/agile/scrum/sprints). 
+
+## Project Management
+
+We will use Jira to manage our workload with tickets that capture the scope of the work we're doing. The two most important interfaces are:
+
+- **The board** where you'll see your currently assigned tickets. [Link](https://dsd-cohort-summer-2025.atlassian.net/jira/software/projects/CHRT/boards/1)
+- **The backlog** where you'll see all the tickets at once that have been created for the project. [Link](https://dsd-cohort-summer-2025.atlassian.net/jira/software/projects/CHRT/boards/1/backlog). 
+
+It will be up to you to create Jira tickets, commit your code, and handle pull requests. Make sure to read these guidelines so you're set up for success:
+
+- [JIRA Ticket Writing Guidelines](../../wiki/JIRA-Ticket-Writing-Guidelines)
+- [Version Control Workflow Guidelines](../../wiki/Version-Control-Workflow-Guidelines)
+- [Code Review Process Guidelines](../../wiki/Code-Review-Process-Guidelines)
