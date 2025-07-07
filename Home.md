@@ -16,7 +16,7 @@ For this project, the team will meet in a Discord voice channel **every Monday**
 We will also have **Demo Meetings** in a Discord voice channel on a *TBD day of the week* where team members will show off front-end or back-end functionality they’ve been working on. The goal is to share progress with the team, learn from each other's implementations and show how all the parts of the project are coming together.
 -->
 
-**Everyone is encouraged to participate**, even if your work is in progress or not yet "finished."
+We will also occasionally have demos during these meetings where team members will show off front-end or back-end functionality they’ve been working on. The goal is to share progress with the team, learn from each other's implementations and show how all the parts of the project are coming together. **Everyone is encouraged to participate**, even if your work is in progress or not yet "finished."
 
 ## Project Management
 
