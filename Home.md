@@ -16,8 +16,8 @@ We will use Jira to manage our workload with tickets that capture the scope of t
 - **The board** where you'll see your currently assigned tickets. [Link](https://dsd-cohort-summer-2025.atlassian.net/jira/software/projects/CHRT/boards/1)
 - **The backlog** where you'll see all the tickets at once that have been created for the project. [Link](https://dsd-cohort-summer-2025.atlassian.net/jira/software/projects/CHRT/boards/1/backlog). 
 
-It will be up to you to create Jira tickets, commit your code, and handle pull requests. Make sure to read these guidelines so you're set up for success:
+It will be up to you to create Jira tickets, commit your code, and handle pull requests. Make sure to read these guidelines so you're set up for success. Be sure to read the following:
 
-- [JIRA Ticket Writing Guidelines](../../wiki/JIRA-Ticket-Writing-Guidelines)
-- [Version Control Workflow Guidelines](../../wiki/Version-Control-Workflow-Guidelines)
-- [Code Review Process Guidelines](../../wiki/Code-Review-Process-Guidelines)
+- [JIRA Ticket Writing Guidelines](./JIRA-Ticket-Writing-Guidelines)
+- [Version Control Workflow Guidelines](./wiki/Version-Control-Workflow-Guidelines)
+- [Code Review Process Guidelines](./wiki/Code-Review-Process-Guidelines)
