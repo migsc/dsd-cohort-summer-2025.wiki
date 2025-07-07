@@ -1,12 +1,13 @@
-## Contacts
+## Leads Contacts
 
 Your cohort leads are:
 
 - Miguel Chateloin (mchateloin@gmail.com, @migsch on Discord)
 
-## Check-Ins and Meeting
+## Check-Ins and Meetings
 
-For this project, leads will check in with the team over Discord every Monday and Friday to get a sense of how much time team members have available and what they can accomplish. This will function as a simplified form of [sprint planning](https://www.atlassian.com/agile/scrum/sprints). 
+For this project, leads will check in with members in the team's Discord channel **every Monday** and **Friday** to get a sense of how much time team members have available and what they can accomplish. This will function as a simplified form of [sprint planning](https://www.atlassian.com/agile/scrum/sprints) and [sprint retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective).
+
 
 ## Project Management
 
