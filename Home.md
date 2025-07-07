@@ -24,3 +24,9 @@ It will be up to you to create Jira tickets, commit your code, and handle pull r
 - [JIRA Ticket Writing Guidelines](./JIRA-Ticket-Writing-Guidelines)
 - [Version Control Workflow Guidelines](./wiki/Version-Control-Workflow-Guidelines)
 - [Code Review Process Guidelines](./wiki/Code-Review-Process-Guidelines)
+
+Other recommended articles:
+- [Over-Engineering. The Art of Keeping It Simple](https://medium.com/%40juliosalina/over-engineering-the-art-of-keeping-it-simple-a78a54ea2437)
+- [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
+- [How to Make Good Code Reviews Better](The Pragmatic Engineer](https://stackoverflow.blog/2019/09/30/how-to-make-good-code-reviews-better/)
+
