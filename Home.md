@@ -1,8 +1,8 @@
-## Leads Contacts
+## Lead Contacts
 
 Your cohort leads are:
 
-- Miguel Chateloin (mchateloin@gmail.com, @migsch on Discord)
+- Miguel Chateloin (@migsch on Discord)
 
 ## Check-Ins and Meetings
 
