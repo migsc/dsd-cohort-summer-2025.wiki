@@ -3,6 +3,7 @@
 Your cohort leads are:
 
 - Miguel Chateloin (@migsch on Discord)
+- David Ojo (@uknownplague on Discord)
 
 ## Check-Ins and Meetings
 
@@ -10,7 +11,7 @@ Your cohort leads are:
 For this project, leads will check in with members in the team's Discord channel **every Monday** and **Friday** to get a sense of how much time team members have available and what they can accomplish. This will function as a simplified form of [sprint planning](https://www.atlassian.com/agile/scrum/sprints) and [sprint retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective).
 -->
 
-For this project, the team will meet in a Discord voice channel **every Monday** and **Friday** at a TBD time. During these meetings, leads will get a sense of how much time team members have available and what they can accomplish. This will function as a simplified form of [sprint planning](https://www.atlassian.com/agile/scrum/sprints) and [sprint retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective).
+For this project, the team will meet in a Discord voice channel **every Monday** and **Friday** at a 5pm CT/6pm EST. During these meetings, leads will get a sense of how much time team members have available and what they can accomplish. This will function as a simplified form of [sprint planning](https://www.atlassian.com/agile/scrum/sprints) and [sprint retrospective](https://www.scrum.org/resources/what-is-a-sprint-retrospective).
 
 <!--
 We will also have **Demo Meetings** in a Discord voice channel on a *TBD day of the week* where team members will show off front-end or back-end functionality they’ve been working on. The goal is to share progress with the team, learn from each other's implementations and show how all the parts of the project are coming together.
