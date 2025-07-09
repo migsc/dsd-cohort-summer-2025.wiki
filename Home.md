@@ -29,8 +29,8 @@ We will use Jira to manage our workload with tickets that capture the scope of t
 It will be up to you to create Jira tickets, commit your code, and handle pull requests. Make sure to read these guidelines so you're set up for success:
 
 - [JIRA Ticket Writing Guidelines](./JIRA-Ticket-Writing-Guidelines)
-- [Version Control Workflow Guidelines](./wiki/Version-Control-Workflow-Guidelines)
-- [Code Review Process Guidelines](./wiki/Code-Review-Process-Guidelines)
+- [Version Control Workflow Guidelines](./Version-Control-Workflow-Guidelines)
+- [Code Review Process Guidelines](./Code-Review-Process-Guidelines)
 
 Other recommended articles:
 - [Over-Engineering. The Art of Keeping It Simple](https://medium.com/%40juliosalina/over-engineering-the-art-of-keeping-it-simple-a78a54ea2437)
